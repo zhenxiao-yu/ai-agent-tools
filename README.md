@@ -349,7 +349,7 @@ Never commit secrets, provider keys, or filled `.env` files.
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE).
+Released under the [MIT License](LICENSE).
 
 ## Acknowledgments
 

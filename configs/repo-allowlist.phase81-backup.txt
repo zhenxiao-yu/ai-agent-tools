@@ -4,4 +4,4 @@
 # Example:
 # C:\path\to\my\web-app
 C:\ai-agent-tools\test-repos\web-agent-test
-H:\Github\M4rketView
+# C:\path\to\your\repo

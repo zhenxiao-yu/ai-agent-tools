@@ -1,31 +1,16 @@
 # Security Policy
 
-## Supported Versions
-
-| Version | Supported |
-|---|---|
-| Latest on `master` | Yes |
-| Older tagged releases | Best effort |
-
 ## Reporting a Vulnerability
 
-Please do **not** open a public GitHub issue for security vulnerabilities.
+Please report security vulnerabilities **privately** rather than opening a
+public issue:
 
-Report vulnerabilities privately by email to **markyu0615@gmail.com** with:
-- a description of the issue and potential impact
-- reproduction steps or proof of concept
-- any suggested mitigation if you have one
+- Open a private report via
+  [GitHub Security Advisories](../../security/advisories/new).
 
-You should receive an acknowledgement within 72 hours for a valid report.
+Include steps to reproduce, the impact, and the affected commit or version.
+I aim to acknowledge reports within 7 days and will keep you updated on the fix.
 
-## Scope
+## Supported Versions
 
-This repository mainly contains local automation, dashboard utilities, prompts, and workflow docs. The highest-risk areas are:
-- accidental secret exposure in scripts or docs
-- unsafe automation that modifies git state or local files unexpectedly
-- command injection or untrusted input handling in automation scripts
-- local dashboard features that expose sensitive machine or repo data
-
-## Disclosure Guidance
-
-Please give reasonable time for investigation and remediation before public disclosure. If a report is confirmed, the fix will be documented in the changelog and release notes when appropriate.
+This is a personal project; security fixes are applied to the latest `main`.

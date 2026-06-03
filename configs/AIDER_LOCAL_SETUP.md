@@ -11,10 +11,10 @@ aider --model ollama/qwen2.5-coder:14b
 If `aider` is not on PATH, use the installed full path:
 
 ```powershell
-C:\Users\YZX06\.local\bin\aider.exe --model ollama/qwen2.5-coder:14b
+%USERPROFILE%\.local\bin\aider.exe --model ollama/qwen2.5-coder:14b
 ```
 
-The worker script resolves Aider automatically by checking PATH and `C:\Users\YZX06\.local\bin\aider.exe`.
+The worker script resolves Aider automatically by checking PATH and `%USERPROFILE%\.local\bin\aider.exe`.
 
 ## With Validation
 
